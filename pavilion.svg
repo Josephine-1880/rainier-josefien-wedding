@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <title>Vondelparkpaviljoen, Amsterdam</title>
+  <desc>A simplified architectural line drawing based on the historic front elevation, with a central clock, arcades and two domed towers.</desc>
+  <defs>
+    <g id="arch">
+      <path d="M0 76V25a20 20 0 0 1 40 0v51M4 76V26a16 16 0 0 1 32 0v50M0 29h40M20 6v70M4 51h32M-4 78h48M-4 82h48"/>
+      <path d="M-5 76V24a25 25 0 0 1 50 0v52M-8 22h7m38 0h9M-7 27h6m38 0h8" stroke-width=".65"/>
+    </g>
+    <g id="upper-window">
+      <path d="M0 54V16a15 15 0 0 1 30 0v38ZM4 51V17a11 11 0 0 1 22 0v34M15 5v46M4 29h22M-4 57h38M-3 -3h36M-4 0h38"/>
+    </g>
+    <g id="baluster">
+      <path d="M0 0h7M1 3h5L4 7l2 9H1l2-9ZM0 19h7" stroke-width=".8"/>
+    </g>
+    <g id="railing">
+      <path d="M0 0h148M0 3h148M0 22h148M0 25h148"/>
+      <use href="#baluster" x="4" y="3"/><use href="#baluster" x="17" y="3"/>
+      <use href="#baluster" x="30" y="3"/><use href="#baluster" x="43" y="3"/>
+      <use href="#baluster" x="56" y="3"/><use href="#baluster" x="69" y="3"/>
+      <use href="#baluster" x="82" y="3"/><use href="#baluster" x="95" y="3"/>
+      <use href="#baluster" x="108" y="3"/><use href="#baluster" x="121" y="3"/>
+      <use href="#baluster" x="134" y="3"/>
+    </g>
+    <g id="tower">
+      <path d="M0 372V244h62v128M-5 244h72v-7H-5ZM-2 233h66v-7H-2ZM4 225v-42h54v42M0 181h62v-6H0ZM6 175c0-22 8-42 25-53 17 11 25 31 25 53M10 175c0-21 7-39 21-53 14 14 21 32 21 53M20 175l11-53 11 53M-2 169h66M27 122v-10h8v10M31 112v-14M27 104h8"/>
+      <path d="M9 220v-25a8 8 0 0 1 16 0v25ZM37 220v-25a8 8 0 0 1 16 0v25ZM17 191v29m28-29v29M4 225h54M8 254h46M8 366h46M2 341h58M2 345h58"/>
+      <use href="#arch" transform="translate(11 268) scale(.98 1.03)"/>
+      <path d="M0 258h7m48 0h7M0 266h7m48 0h7M0 320h7m48 0h7M0 329h7m48 0h7" stroke-width=".6"/>
+      <path d="M31 98V26m0 7c14-8 25 15 42 13v25C56 72 45 49 31 57m0-16c14-8 25 15 42 13" stroke-width=".9"/>
+    </g>
+    <g id="wing">
+      <path d="M0 372V250h153v122M0 252h153M0 258h153M0 264h153M0 350h153M0 355h153M0 372h153M0 241h153M0 220h153M0 214h153M0 211l11-29h142M6 211l11-24h136"/>
+      <use href="#arch" x="8" y="272"/><use href="#arch" x="57" y="272"/><use href="#arch" x="106" y="272"/>
+      <path d="M4 270v78m49-78v78m49-78v78m47-78v78M0 270h153M7 198h146M18 187l-7 21m21-21-7 21m21-21-7 21m21-21-7 21m21-21-7 21m21-21-7 21m21-21-7 21m21-21-7 21m21-21-7 21" stroke-width=".6"/>
+      <use href="#railing" x="2" y="222"/>
+      <path d="M8 361h29v11H8ZM57 361h29v11H57ZM106 361h29v11h-29Z" stroke-width=".75"/>
+    </g>
+    <g id="finial"><path d="M0 0v-12m-3 5h6M-3 0h6M-4 3h8" stroke-width=".8"/></g>
+  </defs>
+  <g id="pavilion" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 398h716M60 394h680M77 382h646M80 372h640" stroke-width=".8"/>
+    <use href="#tower" x="97"/><use href="#tower" x="641"/>
+    <use href="#wing" x="160"/><use href="#wing" transform="translate(640 0) scale(-1 1)"/>
+    <path d="M313 372V174h174v198M308 177h184v-8H308ZM312 165h176v-7H312ZM322 157l32-67h92l32 67M330 157l29-61h82l29 61M352 88h96v-7h-96ZM349 78h102M350 73h100"/>
+    <path d="M322 180h156M320 184h160M317 251h166M310 258h180M313 264h174M313 350h174M313 355h174"/>
+    <use href="#upper-window" x="331" y="190"/><use href="#upper-window" x="385" y="190"/><use href="#upper-window" x="439" y="190"/>
+    <path d="M322 187v60m47-60v60m8-60v60m47-60v60m8-60v60m46-60v60M319 188h8m39 0h7m1 0h8m39 0h7m1 0h8m39 0h7M319 248h8m39 0h7m1 0h8m39 0h7m1 0h8m39 0h7" stroke-width=".8"/>
+    <use href="#arch" x="327" y="270"/><use href="#arch" x="380" y="270"/><use href="#arch" x="433" y="270"/>
+    <path d="M381 348v24m38-24v24M385 348v24m30-24v24M382 357h36M382 363h36M324 361h37v11h-37ZM439 361h37v11h-37Z"/>
+    <path d="M377 372h46l7 6h-60ZM370 378h60l7 6h-74ZM363 384h74l7 6h-88ZM356 390h88l7 7H349Z"/>
+    <circle cx="400" cy="119" r="17"/><circle cx="400" cy="119" r="13"/>
+    <path d="M400 108v11l7 4M400 103v3m0 26v3m-16-16h3m26 0h3M374 139h52M369 145h62M362 152h76M369 100l-20 47m82-47 20 47" stroke-width=".8"/>
+    <path d="M319 158v-14m-4 10h8m-6-10 2-6 2 6M481 158v-14m-4 10h8m-6-10 2-6 2 6"/>
+    <use href="#finial" x="354" y="78"/><use href="#finial" x="369" y="78"/>
+    <use href="#finial" x="385" y="78"/><use href="#finial" x="400" y="78"/>
+    <use href="#finial" x="415" y="78"/><use href="#finial" x="431" y="78"/><use href="#finial" x="446" y="78"/>
+    <path d="M400 65V8m0 8c14-7 29 15 44 12v23c-15 3-30-19-44-12m0-15c14-7 29 15 44 12" stroke-width=".9"/>
+    <path d="M45 373v-56m-6 56h12m-8-56h4m-2-2v-8m-7 10h14m-10-7h6M755 373v-56m-6 56h12m-8-56h4m-2-2v-8m-7 10h14m-10-7h6" stroke-width=".8"/>
+    <use href="#railing" transform="translate(48 352) scale(.32 .8)"/>
+    <use href="#railing" transform="translate(705 352) scale(.32 .8)"/>
+    <path d="M183 399l-3-13h25l-3 13m-11-13v-10m-9 5 9 4 9-5M598 399l-3-13h25l-3 13m-10-13v-10m-9 5 9 4 9-5" stroke-width=".8"/>
+    <path d="M178 403h28m387 0h30M91 388h22m578 0h22M257 382h23m244 0h17" stroke-width=".6"/>
+  </g>
+</svg>

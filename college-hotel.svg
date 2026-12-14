@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440">
+  <title>College Hotel, Amsterdam</title>
+  <desc>A soft, hand-drawn style line drawing of the brick school building with two gables, a small central gable, arched dormers, the old leaning tree in front and a garden fence.</desc>
+  <defs>
+    <filter id="ch-soft" x="-2%" y="-4%" width="104%" height="108%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="11" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <g id="ch-window">
+      <path d="M0 60V12Q17-2 34 12V60Q34 62 32 62H2Q0 62 0 60ZM3 59V13Q17 2 31 13V59M17 5v57M0 24h34"/>
+      <path d="M-4 12Q17-9 38 12M-5 63Q17 65 39 63M-3 66.5Q17 68 37 66.5" stroke-width=".6"/>
+    </g>
+    <g id="ch-small-window" stroke-width=".75">
+      <rect x="0" y="0" width="24" height="34" rx="3"/>
+      <path d="M12 1v32M1 12h22M-3 36.5Q12 38 27 36.5"/>
+    </g>
+    <g id="ch-anchor">
+      <path d="M0-8C-3-5-3-2 0 0 3-2 3-5 0-8ZM-6-3c0 4 3 5 6 5s6-1 6-5M0 2v6M-3 5h6" stroke-width=".6"/>
+    </g>
+    <g id="ch-fence" stroke-width=".55">
+      <path d="M0 387h40M0 399h40M5 404v-21M15 404v-21M25 404v-21M35 404v-21"/>
+      <circle cx="5" cy="381.5" r="1.4"/><circle cx="15" cy="381.5" r="1.4"/>
+      <circle cx="25" cy="381.5" r="1.4"/><circle cx="35" cy="381.5" r="1.4"/>
+    </g>
+    <g id="ch-wing">
+      <path d="M90 392V200m160 192V206M94 392V204"/>
+      <path d="M90 200v-6q0-2 2-2h10l60-72q8-10 16 0l60 72h10q2 0 2 2v6M108 200l56-69q6-7 12 0l56 69M86 200h168M90 206h160M90 212h160"/>
+      <use href="#ch-small-window" x="144" y="160"/>
+      <use href="#ch-small-window" x="172" y="160"/>
+      <path d="M162 146a8 8 0 0 1 16 0Zm8-8v8m-5-6 5 6m5-6-5 6" stroke-width=".6"/>
+      <use href="#ch-window" x="112" y="226"/><use href="#ch-window" x="194" y="226"/>
+      <use href="#ch-window" x="112" y="316"/><use href="#ch-window" x="194" y="316"/>
+      <use href="#ch-anchor" x="170" y="303"/><use href="#ch-anchor" x="170" y="221"/>
+    </g>
+  </defs>
+  <g id="college-hotel" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" filter="url(#ch-soft)">
+    <path d="M250 206l36-51q4-5 10-5h97M407 150h97q6 0 10 5l36 51"/>
+    <path d="M262 190H365M435 190H538M274 172H378M422 172H526" stroke-width=".6"/>
+    <path d="M318 150v-22h14v22"/>
+    <rect x="315" y="122" width="20" height="6" rx="2.5"/>
+    <path d="M281 190v-12q0-12 9-15 9 3 9 15v12ZM290 163v-6M501 190v-12q0-12 9-15 9 3 9 15v12ZM510 163v-6" stroke-width=".75"/>
+    <rect x="285" y="176" width="10" height="14" rx="2" stroke-width=".75"/>
+    <rect x="505" y="176" width="10" height="14" rx="2" stroke-width=".75"/>
+    <use href="#ch-wing"/>
+    <use href="#ch-wing" transform="translate(800 0) scale(-1 1)"/>
+    <path d="M250 206h300M250 212h300M90 300h620M90 306h620M90 380h620M86 392h628"/>
+    <path d="M352 206v-6q0-2 2-2h6l34-49q6-9 12 0l34 49h6q2 0 2 2v6M366 206l29-44q5-8 10 0l29 44M400 140v-11"/>
+    <circle cx="400" cy="126" r="3" stroke-width=".75"/>
+    <rect x="390" y="178" width="20" height="26" rx="3" stroke-width=".75"/>
+    <path d="M400 179v24M391 190h18" stroke-width=".75"/>
+    <use href="#ch-window" x="278" y="226"/><use href="#ch-window" x="383" y="226"/><use href="#ch-window" x="488" y="226"/>
+    <use href="#ch-window" x="278" y="316"/><use href="#ch-window" x="488" y="316"/>
+    <path d="M380 392v-62q20-18 40 0v62ZM384 392v-60q16-14 32 0v60M400 322v70M384 346h32M376 324q24-22 48 0"/>
+    <path d="M372 392q28 1.5 56 0M366 398q34 1.5 68 0" stroke-width=".75"/>
+    <use href="#ch-anchor" x="265" y="303"/><use href="#ch-anchor" x="345" y="303"/>
+    <use href="#ch-anchor" x="455" y="303"/><use href="#ch-anchor" x="535" y="303"/>
+    <use href="#ch-anchor" x="265" y="218"/><use href="#ch-anchor" x="535" y="218"/>
+    <use href="#ch-fence" x="40"/><use href="#ch-fence" x="80"/><use href="#ch-fence" x="120"/><use href="#ch-fence" x="160"/>
+    <use href="#ch-fence" x="200"/><use href="#ch-fence" x="240"/><use href="#ch-fence" x="280"/><use href="#ch-fence" x="320"/>
+    <use href="#ch-fence" x="440"/><use href="#ch-fence" x="480"/><use href="#ch-fence" x="520"/><use href="#ch-fence" x="560"/>
+    <use href="#ch-fence" x="600"/><use href="#ch-fence" x="640"/><use href="#ch-fence" x="680"/><use href="#ch-fence" x="720"/>
+    <rect x="358" y="375" width="6" height="29" rx="2" stroke-width=".75"/>
+    <rect x="436" y="375" width="6" height="29" rx="2" stroke-width=".75"/>
+    <circle cx="361" cy="371.5" r="2" stroke-width=".75"/>
+    <circle cx="439" cy="371.5" r="2" stroke-width=".75"/>
+    <path d="M30 404q370 2 740 0M384 404q-4 11-8 22h48q-4-11-8-22M60 412h120m440 0h120" stroke-width=".7"/>
+  </g>
+</svg>

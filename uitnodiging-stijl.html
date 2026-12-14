@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="nl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light only">
+  <title>Rainier &amp; Josefien — Uitnodiging, stijlvoorstel</title>
+  <style>
+    @font-face { font-family: "Pinyon Script"; src: url("fonts/PinyonScript-Regular.ttf") format("truetype"); font-display: swap; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+    @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-Italic.ttf") format("truetype"); font-style: italic; font-display: swap; }
+
+    /* "A day in the park in May" palette */
+    :root {
+      color-scheme: light;
+      --paper: #f8f3ea;
+      --page: #f3efe6;
+      --ink: #4f5f4d;
+      --ink-soft: #7a8777;
+      --rose-ink: #a9616d;
+      --sage-line: #8ca587;
+      --sage-deep: #64805f;
+      --mint: #dcebd6;
+      --blush: #f5d2d5;
+      --blush-line: #cf8e98;
+      --peach: #f8dcc5;
+      --peach-line: #d79f7c;
+      --lilac: #e4d8ef;
+      --lilac-line: #a690c2;
+      --powder: #d5e4f2;
+      --powder-line: #87a5cc;
+      --butter: #f5e8b2;
+      --butter-line: #cdb25f;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--page); }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "Cormorant Garamond", Georgia, serif;
+      background:
+        radial-gradient(1200px 600px at 15% -10%, #e6f0e1 0%, transparent 60%),
+        radial-gradient(900px 600px at 110% 20%, #f6e2e4 0%, transparent 55%),
+        radial-gradient(900px 700px at 50% 120%, #e7e4f1 0%, transparent 60%),
+        var(--page);
+      min-height: 100vh;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 40px 20px 72px; }
+    header { text-align: center; margin-bottom: 32px; }
+    .kicker { margin: 0; font-size: 13px; letter-spacing: .28em; text-transform: uppercase; color: var(--ink-soft); }
+    h1 { margin: 6px 0 8px; font-family: "Pinyon Script", cursive; font-weight: 400; font-size: clamp(40px, 7vw, 64px); line-height: 1.1; color: var(--rose-ink); }
+    .lead { max-width: 620px; margin: 0 auto; font-size: 19px; line-height: 1.6; font-style: italic; color: var(--ink-soft); }
+
+    .stage { display: grid; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); gap: 48px; align-items: start; }
+    .card {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 3px;
+      box-shadow: 0 1px 2px rgba(60, 50, 40, .10), 0 18px 40px -18px rgba(60, 50, 40, .35);
+      overflow: hidden;
+      background: var(--paper);
+    }
+    .card svg { display: block; width: 100%; height: 100%; }
+
+    .notes h2 { margin: 0 0 6px; font-weight: 500; font-size: 13px; letter-spacing: .26em; text-transform: uppercase; color: var(--ink-soft); }
+    .notes section { padding: 22px 0; border-top: 1px solid rgba(79, 95, 77, .15); }
+    .notes section:first-child { border-top: 0; padding-top: 4px; }
+    .notes p { margin: 0; font-size: 18px; line-height: 1.6; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 14px 10px; margin: 12px 0 0; padding: 0; list-style: none; }
+    .swatches li { font-size: 15px; line-height: 1.3; }
+    .swatches span { display: block; height: 46px; margin-bottom: 6px; border-radius: 50% / 46%; border: 1px solid rgba(79, 95, 77, .12); }
+    .swatches small { display: block; font-size: 12px; letter-spacing: .08em; color: var(--ink-soft); }
+    .type-sample { display: flex; align-items: baseline; gap: 18px; margin-top: 10px; flex-wrap: wrap; }
+    .type-script { font-family: "Pinyon Script", cursive; font-size: 40px; color: var(--rose-ink); line-height: 1.2; }
+    .type-caps { font-size: 17px; letter-spacing: .32em; text-transform: uppercase; }
+    .type-italic { font-style: italic; font-size: 24px; }
+    .type-label { display: block; margin-top: 2px; font-size: 13px; color: var(--ink-soft); letter-spacing: .04em; }
+    .motifs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 12px; }
+    .motifs figure { margin: 0; text-align: center; }
+    .motifs svg { width: 100%; height: 120px; background: var(--paper); border-radius: 4px; }
+    .motifs figcaption { margin-top: 6px; font-size: 14px; color: var(--ink-soft); }
+    .t-script { font-family: "Pinyon Script", cursive; }
+    .t-caps { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; }
+    .t-italic { font-family: "Cormorant Garamond", Georgia, serif; font-style: italic; }
+    footer { margin-top: 48px; text-align: center; font-size: 14px; color: var(--ink-soft); font-style: italic; }
+
+    @media (max-width: 860px) {
+      .stage { grid-template-columns: 1fr; gap: 32px; }
+      .card { max-width: 520px; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">Stijlvoorstel uitnodiging</p>
+      <h1>Een dag in het park, in mei</h1>
+      <p class="lead">Een handgetekend ovaal vol art-nouveau-tulpen en kleine bloesems, in zachte meikleuren. Klassiek en romantisch, met een knipoog naar het Vondelpark.</p>
+    </header>
+
+    <div class="stage">
+      <div class="card">
+        <svg viewBox="0 0 600 800" role="img" aria-labelledby="invite-title invite-desc">
+          <title id="invite-title">Uitnodiging Rainier &amp; Josefien</title>
+          <desc id="invite-desc">Een handgetekend ovaal met tulpen, bloesems en krullen. Bovenaan: wij gaan trouwen. In het ovaal: Rainier en Josefien. Onderaan: 22 mei 2027, Amsterdam.</desc>
+          <defs>
+            <filter id="hand" x="-5%" y="-5%" width="110%" height="110%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+            <filter id="grain" x="0" y="0" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" stitchTiles="stitch"/>
+              <feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0.06 0"/>
+            </filter>
+            <pattern id="linen" width="3.2" height="40" patternUnits="userSpaceOnUse">
+              <rect width="0.7" height="40" fill="#6d5f4e" opacity="0.05"/>
+            </pattern>
+
+            <g id="tulip" stroke="var(--line)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+              <path fill="var(--petal)" d="M0 0C-12-3-27-12-31-28C-35-34-29-38-33-45C-27-44-27-52-21-54C-20-47-14-46-12-38C-8-26-4-12 0 0Z"/>
+              <path fill="var(--petal)" d="M0 0C12-3 27-12 31-28C35-34 29-38 33-45C27-44 27-52 21-54C20-47 14-46 12-38C8-26 4-12 0 0Z"/>
+              <path fill="var(--petal-front)" d="M0 0C-11-7-17-24-15-41C-20-48-13-53-14-61C-8-57-6-67 0-69C3-62 8-64 11-57C10-50 17-47 13-39C15-23 10-8 0 0Z"/>
+              <path fill="none" stroke-width="0.9" d="M0-5C-1-22-3-38-1-58M-4-9C-13-20-19-30-22-41M4-9C13-20 19-30 22-41M-8-30C-10-36-10-42-8-47M8-30C10-36 10-42 8-47"/>
+              <path fill="var(--mint)" stroke="var(--sage-line)" d="M-7 3C-5-2-2-3 0-1C2-3 5-2 7 3C3 1-3 1-7 3Z"/>
+            </g>
+            <g id="bud" stroke="var(--line)" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+              <path fill="var(--petal)" d="M0 0C-9-6-11-18-6-28C-4-33 0-38 1-40C4-34 9-30 9-22C10-12 7-4 0 0Z"/>
+              <path fill="none" stroke-width="0.8" d="M0-4C-2-16 0-28 1-37"/>
+              <path fill="var(--mint)" stroke="var(--sage-line)" d="M-6 3C-4-1-1-2 0 0C2-2 4-1 6 3C2 1-2 1-6 3Z"/>
+            </g>
+            <g id="blossom" stroke="var(--line)" stroke-width="1.2" stroke-linejoin="round">
+              <path fill="var(--petal)" d="M0-2C-6-6-7-14 0-17C7-14 6-6 0-2Z"/>
+              <path fill="var(--petal)" transform="rotate(72)" d="M0-2C-6-6-7-14 0-17C7-14 6-6 0-2Z"/>
+              <path fill="var(--petal)" transform="rotate(144)" d="M0-2C-6-6-7-14 0-17C7-14 6-6 0-2Z"/>
+              <path fill="var(--petal)" transform="rotate(216)" d="M0-2C-6-6-7-14 0-17C7-14 6-6 0-2Z"/>
+              <path fill="var(--petal)" transform="rotate(288)" d="M0-2C-6-6-7-14 0-17C7-14 6-6 0-2Z"/>
+              <circle r="3" fill="var(--heart)" stroke="var(--heart-line)"/>
+            </g>
+          </defs>
+
+          <rect width="600" height="800" fill="var(--paper)"/>
+          <rect width="600" height="800" fill="url(#linen)"/>
+          <rect width="600" height="800" filter="url(#grain)"/>
+
+          <g filter="url(#hand)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Hand-drawn double oval -->
+            <path stroke="var(--sage-line)" stroke-width="3" d="M300 158C386 156 452 268 451 402C450 540 388 652 298 652C210 653 148 542 149 404C150 268 214 160 300 158Z"/>
+            <path stroke="var(--sage-line)" stroke-width="1.3" opacity=".8" d="M318 165C392 174 445 284 443 404C441 532 384 643 303 645C221 647 157 540 157 410C157 300 201 196 262 170"/>
+
+            <!-- Top-right: nodding blush tulip on a long winding stem -->
+            <g stroke="var(--sage-deep)">
+              <path stroke-width="2.4" d="M446 540C480 470 488 380 474 300C464 240 452 196 434 168C418 144 396 134 380 146C368 156 368 172 376 186"/>
+              <path stroke-width="1.2" d="M450 532C482 466 490 382 478 304"/>
+              <path fill="var(--mint)" stroke-width="1.5" d="M476 340C500 300 518 250 508 204C500 246 488 296 476 340Z"/>
+              <path stroke-width=".9" d="M478 334C494 296 506 252 506 214"/>
+              <path fill="var(--mint)" stroke-width="1.5" d="M462 470C494 500 514 548 506 598C496 552 480 508 462 470Z"/>
+              <path stroke-width=".9" d="M466 476C490 506 504 548 504 586"/>
+              <path fill="var(--mint)" stroke-width="1.5" d="M432 166C452 150 470 120 466 92C454 118 442 142 432 166Z"/>
+            </g>
+            <use href="#tulip" transform="translate(376 186) rotate(196) scale(1.3)" style="--petal: var(--blush); --petal-front: #f9e2e3; --line: var(--blush-line)"/>
+            <use href="#bud" transform="translate(468 94) rotate(24) scale(.85)" style="--petal: var(--blush); --line: var(--blush-line)"/>
+
+            <!-- Bottom-left: upright peach tulip, stem looping out to the left -->
+            <g stroke="var(--sage-deep)">
+              <path stroke-width="2.4" d="M222 618C200 668 150 690 124 664C100 640 108 600 132 588C148 580 160 572 168 556"/>
+              <path stroke-width="1.2" d="M216 626C192 670 148 686 128 662"/>
+              <path fill="var(--mint)" stroke-width="1.5" d="M122 650C96 610 92 548 112 496C114 548 116 600 122 650Z"/>
+              <path stroke-width=".9" d="M119 640C102 600 100 552 110 508"/>
+              <path fill="var(--mint)" stroke-width="1.5" d="M142 676C166 698 192 706 214 702C192 698 166 690 142 676Z"/>
+            </g>
+            <use href="#tulip" transform="translate(168 556) rotate(24) scale(1.35)" style="--petal: var(--peach); --petal-front: #fbe8d9; --line: var(--peach-line)"/>
+
+            <!-- Small blossoms on curling tendrils -->
+            <g stroke="var(--sage-deep)" stroke-width="1.5">
+              <path d="M206 224C188 202 182 176 196 156"/>
+              <path d="M192 250C160 248 140 222 150 198C158 180 182 184 180 200C178 212 164 210 164 200"/>
+              <path d="M151 332C128 328 112 310 118 292C124 276 144 280 142 294C140 304 128 302 130 294"/>
+              <path d="M150 452C138 458 128 456 120 448"/>
+              <path d="M484 412C492 414 498 416 502 420"/>
+              <path d="M418 612C436 640 452 660 466 672"/>
+              <path d="M436 628C466 632 490 620 496 600C500 586 486 576 478 586C472 594 482 602 488 594"/>
+              <path d="M360 640C372 664 392 676 412 676"/>
+            </g>
+            <use href="#blossom" transform="translate(198 144) rotate(10)" style="--petal: var(--lilac); --line: var(--lilac-line); --heart: var(--butter); --heart-line: var(--butter-line)"/>
+            <use href="#blossom" transform="translate(112 442) rotate(-14) scale(.85)" style="--petal: var(--butter); --line: var(--butter-line); --heart: var(--peach); --heart-line: var(--peach-line)"/>
+            <use href="#blossom" transform="translate(510 426) rotate(20) scale(.8)" style="--petal: var(--powder); --line: var(--powder-line); --heart: var(--butter); --heart-line: var(--butter-line)"/>
+            <use href="#blossom" transform="translate(474 682) rotate(30)" style="--petal: var(--powder); --line: var(--powder-line); --heart: var(--butter); --heart-line: var(--butter-line)"/>
+            <use href="#blossom" transform="translate(420 678) rotate(-8) scale(.7)" style="--petal: var(--lilac); --line: var(--lilac-line); --heart: var(--butter); --heart-line: var(--butter-line)"/>
+          </g>
+
+          <!-- Lettering -->
+          <g text-anchor="middle">
+            <text x="300" y="86" class="t-script" font-size="34" fill="var(--rose-ink)">wij gaan</text>
+            <text x="304" y="122" class="t-caps" font-size="21" letter-spacing="6" fill="var(--ink)">TROUWEN</text>
+
+            <text x="300" y="372" class="t-script" font-size="54" fill="var(--rose-ink)">Rainier</text>
+            <text x="300" y="428" class="t-italic" font-size="44" fill="var(--sage-deep)">&amp;</text>
+            <text x="300" y="478" class="t-script" font-size="54" fill="var(--rose-ink)">Josefien</text>
+
+            <text x="300" y="718" class="t-italic" font-size="30" fill="var(--rose-ink)">22.05.2027</text>
+            <text x="304" y="752" class="t-caps" font-size="19" letter-spacing="6" fill="var(--ink)">AMSTERDAM</text>
+          </g>
+        </svg>
+      </div>
+
+      <div class="notes">
+        <section>
+          <h2>Het idee</h2>
+          <p>Gebaseerd op het handgetekende ovaal van je eerste voorbeeld, maar de krullen groeien uit tot lange, slingerende tulpenstelen, zoals in je tweede voorbeeld. Eén tulp buigt van bovenaf het ovaal in, de andere komt van onderen omhoog. Daartussen zitten kleine bloesems en krulletjes. De lijnen zijn bewust een beetje onregelmatig, als met de hand getekend.</p>
+        </section>
+        <section>
+          <h2>Kleuren · mei in het Vondelpark</h2>
+          <ul class="swatches">
+            <li><span style="background:var(--paper)"></span>Papier<small>#F8F3EA</small></li>
+            <li><span style="background:var(--sage-line)"></span>Salie<small>#8CA587</small></li>
+            <li><span style="background:var(--mint)"></span>Mint<small>#DCEBD6</small></li>
+            <li><span style="background:var(--blush)"></span>Blush<small>#F5D2D5</small></li>
+            <li><span style="background:var(--peach)"></span>Perzik<small>#F8DCC5</small></li>
+            <li><span style="background:var(--lilac)"></span>Lila<small>#E4D8EF</small></li>
+            <li><span style="background:var(--powder)"></span>Poederblauw<small>#D5E4F2</small></li>
+            <li><span style="background:var(--butter)"></span>Botergeel<small>#F5E8B2</small></li>
+            <li><span style="background:var(--rose-ink)"></span>Rozenhout<small>#A9616D · tekst</small></li>
+          </ul>
+        </section>
+        <section>
+          <h2>Letters</h2>
+          <div class="type-sample"><span class="type-script">Rainier &amp; Josefien</span></div>
+          <span class="type-label">Pinyon Script, voor namen en accenten</span>
+          <div class="type-sample" style="margin-top:14px"><span class="type-caps">Wij gaan trouwen</span><span class="type-italic">22 mei 2027</span></div>
+          <span class="type-label">Cormorant Garamond, voor kapitalen en cursieve details</span>
+        </section>
+        <section>
+          <h2>Losse motieven</h2>
+          <div class="motifs">
+            <figure>
+              <svg viewBox="-50 -85 100 100" aria-hidden="true"><use href="#tulip" filter="url(#hand)" style="--petal: var(--blush); --petal-front: #f9e2e3; --line: var(--blush-line)"/></svg>
+              <figcaption>Tulp</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="-24 -24 48 48" aria-hidden="true"><use href="#blossom" filter="url(#hand)" style="--petal: var(--lilac); --line: var(--lilac-line); --heart: var(--butter); --heart-line: var(--butter-line)"/></svg>
+              <figcaption>Bloesem</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="-22 -46 44 54" aria-hidden="true"><use href="#bud" filter="url(#hand)" transform="rotate(14)" style="--petal: var(--peach); --line: var(--peach-line)"/></svg>
+              <figcaption>Knop</figcaption>
+            </figure>
+          </div>
+        </section>
+        <section>
+          <h2>Op de website</h2>
+          <p>Dezelfde stijl kan later naar de site: het ovaal als kader rond jullie namen bovenaan de RSVP-pagina, de tulpen en bloesems als kleine sierelementen bij de koppen, en dit kleurenpalet en deze letters in plaats van de huidige. De site zelf heb ik nu nog niet aangepast.</p>
+        </section>
+      </div>
+    </div>
+
+    <footer>Ontwerpvoorstel · Rainier &amp; Josefien · 22 mei 2027</footer>
+  </div>
+</body>
+</html>
