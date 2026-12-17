@@ -168,7 +168,7 @@
   // Light access gate: keeps casual visitors out, but is not real security for a static site.
   const accessKey = "rj-access";
   const accessValue = "granted-v1";
-  const passwordHash = "aec398a08aee16579650b2a93f044b490da03d583c57b5734c6533d908c41d0d";
+  const passwordHash = "bc2d808d2f54434208ea3864aa8db00e64b5c4ab2bfd17279d3daeb135739eac";
   function sha256(text) {
     const k = [];
     let n = 2;
